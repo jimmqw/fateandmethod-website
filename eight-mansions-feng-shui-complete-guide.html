@@ -94,17 +94,42 @@ blockquote p{color:var(--cream);font-style:italic;font-size:1.05rem;margin-botto
 @media(max-width:1000px){.article-layout{grid-template-columns:1fr}.sidebar{display:none}.direction-grid{grid-template-columns:1fr}}
 @media(max-width:600px){nav{padding:16px 24px}.breadcrumb{padding:120px 24px 0}.article-layout{padding:24px 24px 60px}}
 </style>
+
+<style id="nav-unify">
+nav.topnav{position:fixed;top:0;left:0;right:0;z-index:999;display:flex;align-items:center;
+    justify-content:space-between;gap:18px;padding:14px 28px;
+    background:rgba(12,11,9,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+    border-bottom:1px solid rgba(200,170,90,.18)}
+nav.topnav .logo{flex:0 0 auto;font-size:0.95rem;letter-spacing:.18em;white-space:nowrap}
+nav.topnav .nav-links{display:flex;flex-wrap:wrap;gap:14px;list-style:none;margin:0;padding:0;
+    justify-content:flex-end}
+nav.topnav .nav-links a{font-size:0.70rem;letter-spacing:.06em;text-transform:uppercase;
+    white-space:nowrap;text-decoration:none;opacity:.82}
+nav.topnav .nav-links a:hover,nav.topnav .nav-links a.active{opacity:1;color:#d8b968}
+nav.breadcrumb{display:flex!important;align-items:center;gap:8px;flex-wrap:wrap;
+    justify-content:flex-start!important;font-size:.75rem;color:#8a8578;
+    margin:96px 8vw 0!important;padding:0!important;background:none!important;border:0!important;
+    position:static!important}
+nav.breadcrumb a{color:inherit;text-decoration:none}
+nav.breadcrumb a:hover{text-decoration:underline}
+</style>
+
 </head>
 <body>
-<nav>
-<div class="logo">Fate &amp; Method</div>
-<ul class="nav-links">
-<li><a href="/">Home</a></li>
-<li><a href="/feng-shui-fundamentals.html">Feng Shui</a></li>
-<li><a href="/bazi.html">Ba Zi</a></li>
-<li><a href="/ziwei.html">Zi Wei</a></li>
-<li><a href="/liuyao.html">Liu Yao</a></li>
-</ul>
+<nav class="topnav">
+  <a href="./index.html" class="logo">Fate &amp; Method</a>
+  <ul class="nav-links">
+    <li><a href="./ziwei.html">Zi Wei</a></li>
+    <li><a href="./bazi.html">Ba Zi</a></li>
+    <li><a href="./feng-shui-complete-guide-2026.html" class="active">Feng Shui</a></li>
+    <li><a href="./liuyao.html">Liu Yao</a></li>
+    <li><a href="./meihua.html">Mei Hua</a></li>
+    <li><a href="./daliuren.html">Da Liu Ren</a></li>
+    <li><a href="./xuankong.html">Xuan Kong</a></li>
+    <li><a href="./taiyi.html">Tai Yi</a></li>
+    <li><a href="./xiaoliuren.html">Xiao Liu Ren</a></li>
+    <li><a href="./daily-wisdom.html">Daily Wisdom</a></li>
+  </ul>
 </nav>
 
 <div class="breadcrumb">
@@ -116,6 +141,7 @@ blockquote p{color:var(--cream);font-style:italic;font-size:1.05rem;margin-botto
 
 <p class="article-lead">Among Feng Shui's most practical and widely applied systems, the Eight Mansions (Ba Zhai) divides all space into eight directional sectors, each associated with a different quality of life energy. Understanding your personal Kua number and aligning your environment with your auspicious directions is one of the most actionable things you can do with Feng Shui — regardless of your level of belief in the tradition.</p>
 
+<nav class="breadcrumb" style="font-size:0.75rem;color:#8a8578;display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:92px 8vw 0"><a href="./index.html">Home</a><span class="sep" style="opacity:.4">/</span><span>Feng Shui</span><span class="sep" style="opacity:.4">/</span><span>What Is the Eight Mansions ?</span></nav>
 <h1 id="what-is-the-eight-mansions-(ba-zhai)?">What Is the Eight Mansions (Ba Zhai)?</h1>
 <figure class="hero-cover" style="margin:24px 0"><img src="/assets/og/eight-mansions-feng-shui-complete-guide.png" alt="The Eight Mansions (Ba Zhai) Feng Shui: A Complete Guide to Life's Eight Life Directions" width="1200" height="630" loading="lazy" style="width:100%;height:auto;border-radius:12px"></figure>
 

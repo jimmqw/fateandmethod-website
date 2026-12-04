@@ -92,29 +92,50 @@
   }
 }
   </script>
+
+<style id="nav-unify">
+nav.topnav{position:fixed;top:0;left:0;right:0;z-index:999;display:flex;align-items:center;
+    justify-content:space-between;gap:18px;padding:14px 28px;
+    background:rgba(12,11,9,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+    border-bottom:1px solid rgba(200,170,90,.18)}
+nav.topnav .logo{flex:0 0 auto;font-size:0.95rem;letter-spacing:.18em;white-space:nowrap}
+nav.topnav .nav-links{display:flex;flex-wrap:wrap;gap:14px;list-style:none;margin:0;padding:0;
+    justify-content:flex-end}
+nav.topnav .nav-links a{font-size:0.70rem;letter-spacing:.06em;text-transform:uppercase;
+    white-space:nowrap;text-decoration:none;opacity:.82}
+nav.topnav .nav-links a:hover,nav.topnav .nav-links a.active{opacity:1;color:#d8b968}
+nav.breadcrumb{display:flex!important;align-items:center;gap:8px;flex-wrap:wrap;
+    justify-content:flex-start!important;font-size:.75rem;color:#8a8578;
+    margin:96px 8vw 0!important;padding:0!important;background:none!important;border:0!important;
+    position:static!important}
+nav.breadcrumb a{color:inherit;text-decoration:none}
+nav.breadcrumb a:hover{text-decoration:underline}
+</style>
+
 </head>
 <body>
-<nav>
-    <a href="./index.html" class="logo">Fate &amp; Method</a>
-    <ul class="nav-links">
-        <li><a href="./ziwei.html" class="active">Zi Wei</a></li>
-        <li><a href="./liuyao-index.html">Liu Yao</a></li>
-        <li><a href="./meihua-index.html">Mei Hua</a></li>
-        <li><a href="./daliuren-index.html">Da Liu Ren</a></li>
-        <li><a href="./xuankong-index.html">Xuan Kong</a></li>
-        <li><a href="./taiyi-index.html">Tai Yi</a></li>
-        <li><a href="./xiaoliuren-index.html">Xiao Liu Ren</a></li>
-        <li><a href="./bazi.html">Ba Zi</a></li>
-        <li><a href="./daily-wisdom.html">Daily Wisdom</a></li>
-    </ul>
+<nav class="topnav">
+  <a href="./index.html" class="logo">Fate &amp; Method</a>
+  <ul class="nav-links">
+    <li><a href="./ziwei.html" class="active">Zi Wei</a></li>
+    <li><a href="./bazi.html">Ba Zi</a></li>
+    <li><a href="./feng-shui-complete-guide-2026.html">Feng Shui</a></li>
+    <li><a href="./liuyao.html">Liu Yao</a></li>
+    <li><a href="./meihua.html">Mei Hua</a></li>
+    <li><a href="./daliuren.html">Da Liu Ren</a></li>
+    <li><a href="./xuankong.html">Xuan Kong</a></li>
+    <li><a href="./taiyi.html">Tai Yi</a></li>
+    <li><a href="./xiaoliuren.html">Xiao Liu Ren</a></li>
+    <li><a href="./daily-wisdom.html">Daily Wisdom</a></li>
+  </ul>
 </nav>
+<nav class="breadcrumb" style="font-size:0.75rem;color:#8a8578;display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:92px 8vw 0"><a href="./index.html">Home</a><span class="sep" style="opacity:.4">/</span><a href="./ziwei.html">Zi Wei</a><span class="sep" style="opacity:.4">/</span><span>How the 14 Stars Interact</span></nav>
 <header class="page-hero">
     <div class="page-eyebrow">Zi Wei Dou Shu &nbsp;/&nbsp; Star Combinations</div>
     <h1>How the 14 Stars Interact</h1>
 <figure class="hero-cover" style="margin:24px 0"><img src="/assets/og/ziwei-combinations.png" alt="Star Combinations in Zi Wei Dou Shu - How Stars Interact" width="1200" height="630" loading="lazy" style="width:100%;height:auto;border-radius:12px"></figure>
     <p class="page-hero-sub">The real art of Zi Wei Dou Shu: when two stars share a palace, their combination creates a meaning neither star has alone.</p>
 </header>
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="./index.html">Home</a> / <a href="./ziwei.html">Zi Wei</a> / Star Combinations</nav>
 <div class="article-layout">
     <div class="article-body">
     <main class="article-content">
@@ -128,12 +149,12 @@
 
         <h2 id="six-principles">The Six Combination Principles</h2>
         <p>In classical Zi Wei practice, star combinations are governed by six principles:</p>
-        <p><strong>1. Alone is best (鍗曟槦鐙畧)</strong>: A star alone in a palace expresses its pure nature most clearly.</p>
+        <p><strong>1. Alone is best (单星独守)</strong>: A star alone in a palace expresses its pure nature most clearly.</p>
         <p><strong>2. Dominant-dominant (鍙屾槦鍙犱复)</strong>: When two major stars occupy the same palace, one is always stronger. The dominant star sets the overall tone.</p>
-        <p><strong>3. Good-good combination (鏄熺郴鐩哥敓)</strong>: When stars that support each other's nature share a palace, they amplify each other's positive qualities.</p>
-        <p><strong>4. Good-bad combination (鏄熺郴鐩稿厠)</strong>: When stars with conflicting natures share a palace, the tension can produce either destruction or extraordinary dynamism.</p>
-        <p><strong>5. Empty palace (瀹綅涓虹┖)</strong>: An empty palace - one with few or no major stars - does not mean the life domain is absent. It means the energy is dormant.</p>
-        <p><strong>6. Palace at its strongest (瀹己鍒欐樉)</strong>: A palace containing multiple major stars becomes the dominant arena of life.</p>
+        <p><strong>3. Good-good combination (星系相生)</strong>: When stars that support each other's nature share a palace, they amplify each other's positive qualities.</p>
+        <p><strong>4. Good-bad combination (星系相克)</strong>: When stars with conflicting natures share a palace, the tension can produce either destruction or extraordinary dynamism.</p>
+        <p><strong>5. Empty palace (宫位为空)</strong>: An empty palace - one with few or no major stars - does not mean the life domain is absent. It means the energy is dormant.</p>
+        <p><strong>6. Palace at its strongest (宫强则显)</strong>: A palace containing multiple major stars becomes the dominant arena of life.</p>
 
         <h2 id="five-key-combinations">Five Key Combinations to Know</h2>
         <h3>1. Zi Wei + Tian Fu (The Emperor and the Treasurer)</h3>
@@ -162,7 +183,7 @@
         </div>
 
         <h2 id="four-transformations">The Four Transformations: Adding Another Dimension</h2>
-        <p>Star combinations become even more complex when you add the Four Transformations (鍥涘寲):</p>
+        <p>Star combinations become even more complex when you add the Four Transformations (四化):</p>
         <p>Each star can be activated by one of four transformations - 绂?(abundance), 鏉?(power), 绉?(knowledge), or 蹇?(obstacle) - which fundamentally changes its expression in that palace.</p>
 
         <div class="key-point">
